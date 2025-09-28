@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html class="dark" lang="ar" dir="rtl"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>بانالادا - تفاصيل المنتج</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com/" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+<script>
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        colors: {
+          primary: "#1193d4",
+          "background-light": "#f6f7f8",
+          "background-dark": "#121212",
+          "surface-dark": "#1e1e1e",
+          "text-dark-primary": "#ffffff",
+          "text-dark-secondary": "#b3b3b3",
+          "border-dark": "#333333",
+        },
+        fontFamily: {
+          display: ["Inter"],
+          arabic: ["Cairo", "Arial", "sans-serif"],
+        },
+        borderRadius: { DEFAULT: "0.25rem", lg: "0.5rem", xl: "0.75rem", full: "9999px" },
+      },
+    },
+  };
+</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings:
+            'FILL' 0,
+            'wght' 400,
+            'GRAD' 0,
+            'opsz' 24
+        }
+        
+        /* Hide broken images */
+        img[src=""], img[src="undefined"], img[src="null"] {
+            display: none !important;
+        }
+        
+        /* Hide image containers when no image */
+        .image-container-hidden {
+            display: none !important;
+        }
+        
+        /* Smooth transitions for image layout changes */
+        .grid {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-arabic bg-background-dark text-text-dark-primary">
+  <div class="relative flex h-auto min-h-screen w-full flex-col group/design-root overflow-x-hidden">
+<div class="layout-container flex h-full grow flex-col">
+<header class="sticky top-0 z-50 bg-background-dark/95 backdrop-blur-lg border-b border-gray-800">
+<div class="container mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-16">
+<!-- Logo -->
+<div class="flex items-center gap-2 text-white">
+<a href="./index.html" class="text-xl sm:text-2xl font-bold hover:text-primary transition-colors">Panalada</a>
+</div>
+
+<!-- Desktop Navigation -->
+<nav class="hidden md:flex items-center gap-4 lg:gap-6 text-sm font-medium">
+<a class="text-gray-400 hover:text-primary transition-colors" href="./index.html">الرئيسية</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="product_list.html?category=mouse" id="nav-mouse">الفأرة</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="product_list.html?category=keyboard" id="nav-keyboard">لوحات المفاتيح</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="product_list.html?category=headphones" id="nav-headphones">سماعات</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="product_list.html?category=mousepad" id="nav-mousepad">سجادات الفأرة</a>
+</nav>
+
+<!-- Right Side - Search, Actions, Profile -->
+<div class="flex items-center gap-2 sm:gap-4">
+<!-- Search Bar -->
+<div class="relative hidden sm:block">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<svg class="h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+</svg>
+</div>
+<input id="search-input-desktop" class="form-input bg-surface-dark rounded-lg border-gray-700 w-32 sm:w-48 lg:w-64 pr-10 pl-3 py-2 text-sm focus:ring-primary focus:border-primary text-gray-300" placeholder="بحث" type="search"/>
+</div>
+
+<!-- Action Buttons -->
+<div class="flex items-center gap-1 sm:gap-2">
+<button class="p-2 rounded-full hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-gray-400 text-lg sm:text-xl">favorite</span>
+</button>
+<button class="p-2 rounded-full hover:bg-gray-800 transition-colors">
+<span class="material-symbols-outlined text-gray-400 text-lg sm:text-xl">shopping_bag</span>
+</button>
+</div>
+
+<!-- Profile -->
+<div class="size-8 sm:size-10 rounded-full bg-cover bg-center cursor-pointer hover:opacity-80 transition-opacity" data-bg-image="profile.profile7" onclick="toggleLoginModal()"></div>
+
+<!-- Mobile Menu Button -->
+<button class="md:hidden p-2 rounded-lg hover:bg-gray-800 transition-colors" onclick="toggleMobileMenu()">
+<svg class="h-6 w-6 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+</svg>
+</button>
+</div>
+</div>
+
+<!-- Mobile Navigation -->
+<div id="mobile-menu" class="md:hidden hidden border-t border-gray-800 py-4">
+<nav class="flex flex-col gap-4 text-sm font-medium">
+<a class="text-gray-400 hover:text-primary transition-colors px-4 py-2" href="./index.html">الرئيسية</a>
+<a class="text-gray-400 hover:text-primary transition-colors px-4 py-2" href="product_list.html?category=mouse" id="nav-mouse-mobile">الفأرة</a>
+<a class="text-gray-400 hover:text-primary transition-colors px-4 py-2" href="product_list.html?category=keyboard" id="nav-keyboard-mobile">لوحات المفاتيح</a>
+<a class="text-gray-400 hover:text-primary transition-colors px-4 py-2" href="product_list.html?category=headphones" id="nav-headphones-mobile">سماعات</a>
+<a class="text-gray-400 hover:text-primary transition-colors px-4 py-2" href="product_list.html?category=mousepad" id="nav-mousepad-mobile">سجادات الفأرة</a>
+</nav>
+
+<!-- Mobile Search -->
+<div class="mt-4 px-4">
+<div class="relative">
+<div class="absolute inset-y-0 right-0 pr-3 flex items-center pointer-events-none">
+<svg class="h-4 w-4 text-gray-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+</svg>
+</div>
+<input id="search-input-mobile" class="form-input bg-surface-dark rounded-lg border-gray-700 w-full pr-10 pl-3 py-2 text-sm focus:ring-primary focus:border-primary text-gray-300" placeholder="بحث" type="search"/>
+</div>
+</div>
+</div>
+</div>
+</header>
+<main class="px-10 lg:px-20 xl:px-40 py-12 flex-1">
+<div class="max-w-7xl mx-auto">
+<div class="text-sm font-medium text-gray-400 mb-8" id="breadcrumb">
+<a class="hover:text-primary" href="#" id="breadcrumb-category">السماعات</a>
+<span class="mx-2">/</span>
+<span class="text-gray-200" id="breadcrumb-product">سماعات لاسلكية</span>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div>
+<div class="grid grid-cols-2 gap-4">
+<div class="col-span-2 rounded-xl overflow-hidden bg-card-dark">
+<img alt="Headphones main view" class="w-full h-full object-cover" data-image="products.headphones.main_view" src="">
+</div>
+<div class="rounded-xl overflow-hidden bg-card-dark">
+<img alt="Headphones side view" class="w-full h-full object-cover" data-image="products.headphones.side_view" src="">
+</div>
+<div class="rounded-xl overflow-hidden bg-card-dark">
+<img alt="Headphones close up" class="w-full h-full object-cover" data-image="products.headphones.close_up" src="">
+</div>
+</div>
+</div>
+<div>
+<h1 class="text-4xl font-bold text-white mb-4">سماعات لاسلكية فوق الأذن</h1>
+<p class="text-gray-300 mb-6">استمتع بأفضل جودة صوت مع سماعاتنا اللاسلكية فوق الأذن. هذه السماعات توفر صوتًا واضحًا ووضوحًا عاليًا مع باس عميق، مثالية لعشاق الموسيقى والهواة. مع تصميم أنيق ومريح، فهي مثالية لجلسات الاستماع الطويلة.</p>
+<div class="mb-8">
+<p class="text-3xl font-bold text-primary">$199.99</p>
+</div>
+<div class="flex items-center gap-4 mb-8">
+<button class="w-full py-3 px-6 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-colors">أضف إلى السلة</button>
+<button class="w-full py-3 px-6 bg-primary/30 text-primary font-bold rounded-lg hover:bg-primary/40 transition-colors">اشتري الآن</button>
+</div>
+<div>
+<h3 class="text-xl font-bold text-white mb-4">المواصفات</h3>
+<div class="space-y-4 text-sm">
+<div class="flex justify-between border-b border-gray-800 py-3">
+<p class="text-gray-400">التوصيل</p>
+<p class="font-medium text-gray-200">بلوتوث 5.0</p>
+</div>
+<div class="flex justify-between border-b border-gray-800 py-3">
+<p class="text-gray-400">عمر البطارية</p>
+<p class="font-medium text-gray-200">حتى 30 ساعة</p>
+</div>
+<div class="flex justify-between border-b border-gray-800 py-3">
+<p class="text-gray-400">جودة الصوت</p>
+<p class="font-medium text-gray-200">صوت عالي الدقة</p>
+</div>
+<div class="flex justify-between border-b border-gray-800 py-3">
+<p class="text-gray-400">الراحة</p>
+<p class="font-medium text-gray-200">تصميم مريح</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</div>
+</div>
+<script src="js/image-manager.js"></script>
+<script>
+// Product data
+const products = {
+    techgear_wireless: {
+        name: "فأرة تيك جير لاسلكية",
+        price: "$49.99",
+        description: "فأرة لاسلكية عالية الدقة مع مستشعر متقدم. مثالية للاستخدام اليومي والألعاب مع عمر بطارية طويل.",
+        specs: {
+            "التوصيل": "لاسلكي 2.4GHz",
+            "DPI": "حتى 3200",
+            "عمر البطارية": "حتى 12 شهر",
+            "الوزن": "85 جرام"
+        },
+        images: {
+            main: "products.mouse.techgear_wireless",
+            side: null,
+            close: null
+        }
+    },
+    soundwave_noise_canceling: {
+        name: "سماعات ساوند ويف لإلغاء الضوضاء",
+        price: "$199.99",
+        description: "سماعات لاسلكية مع تقنية إلغاء الضوضاء النشط. توفر تجربة صوتية غامرة مع راحة استثنائية.",
+        specs: {
+            "التوصيل": "بلوتوث 5.0",
+            "عمر البطارية": "حتى 30 ساعة",
+            "جودة الصوت": "صوت عالي الدقة",
+            "الراحة": "تصميم مريح"
+        },
+        images: {
+            main: "products.headphones.main_view",
+            side: "products.headphones.side_view",
+            close: "products.headphones.close_up"
+        }
+    },
+    clickmaster_mechanical: {
+        name: "لوحة مفاتيح كليك ماستر ميكانيكية",
+        price: "$129.99",
+        description: "لوحة مفاتيح ميكانيكية مع مفاتيح قابلة للتخصيص. مثالية للمبرمجين واللاعبين.",
+        specs: {
+            "نوع المفاتيح": "ميكانيكية",
+            "التوصيل": "سلكي + لاسلكي",
+            "الإضاءة": "RGB قابلة للتخصيص",
+            "المقاومة": "مقاومة للماء"
+        },
+        images: {
+            main: "products.keyboard.clickmaster_mechanical",
+            side: null,
+            close: null
+        }
+    },
+    ergotech_ergonomic: {
+        name: "سجادة فأرة إيرجو تيك مريحة",
+        price: "$29.99",
+        description: "سجادة فأرة مريحة مصممة لتقليل إجهاد المعصم. سطح ناعم للانزلاق السلس.",
+        specs: {
+            "الحجم": "300x250 مم",
+            "السطح": "ناعم",
+            "السمك": "3 مم",
+            "المادة": "مطاط طبيعي"
+        },
+        images: {
+            main: "products.mousepad.ergotech_ergonomic",
+            side: null,
+            close: null
+        }
+    },
+    gamerpro_gaming: {
+        name: "فأرة جيمر برو للألعاب",
+        price: "$79.99",
+        description: "فأرة ألعاب متقدمة مع DPI قابل للتعديل وأزرار قابلة للبرمجة. مثالية للاعبين المحترفين.",
+        specs: {
+            "DPI": "حتى 16000",
+            "المعدل": "1000 هرتز",
+            "الأزرار": "8 أزرار قابلة للبرمجة",
+            "الإضاءة": "RGB"
+        },
+        images: {
+            main: "products.mouse.gamerpro_gaming",
+            side: null,
+            close: null
+        }
+    },
+    techgear_wired: {
+        name: "لوحة مفاتيح تيك جير سلكية",
+        price: "$59.99",
+        description: "لوحة مفاتيح سلكية متينة مع بناء قوي. مثالية للاستخدام المكتبي اليومي.",
+        specs: {
+            "نوع المفاتيح": "غشاء",
+            "التوصيل": "USB",
+            "المقاومة": "مقاومة للسوائل",
+            "الضمان": "سنتان"
+        },
+        images: {
+            main: "products.keyboard.techgear_wired",
+            side: null,
+            close: null
+        }
+    },
+    soundwave_bluetooth: {
+        name: "سماعات ساوند ويف بلوتوث",
+        price: "$149.99",
+        description: "سماعات بلوتوث مع عمر بطارية طويل وجودة صوت ممتازة. مثالية للاستخدام اليومي.",
+        specs: {
+            "التوصيل": "بلوتوث 5.0",
+            "عمر البطارية": "حتى 25 ساعة",
+            "الشحن": "شحن سريع",
+            "المقاومة": "مقاومة للماء"
+        },
+        images: {
+            main: "products.headphones.soundwave_bluetooth",
+            side: null,
+            close: null
+        }
+    },
+    clickmaster_optical: {
+        name: "فأرة كليك ماستر بصري",
+        price: "$39.99",
+        description: "فأرة بصرية مع تتبع سلس ودقيق. مثالية للاستخدام المكتبي والألعاب الخفيفة.",
+        specs: {
+            "نوع المستشعر": "بصري",
+            "DPI": "حتى 2400",
+            "التوصيل": "USB",
+            "الوزن": "95 جرام"
+        },
+        images: {
+            main: "products.mouse.clickmaster_optical",
+            side: null,
+            close: null
+        }
+    },
+    ergotech_extended: {
+        name: "سجادة فأرة إيرجو تيك ممتدة",
+        price: "$39.99",
+        description: "سجادة فأرة ممتدة للحركات الكبيرة. مثالية للاعبين والمستخدمين المحترفين.",
+        specs: {
+            "الحجم": "900x400 مم",
+            "السطح": "ناعم",
+            "السمك": "4 مم",
+            "المادة": "مطاط طبيعي"
+        },
+        images: {
+            main: "products.mousepad.ergotech_extended",
+            side: null,
+            close: null
+        }
+    },
+    gamerpro_rgb: {
+        name: "لوحة مفاتيح جيمر برو RGB",
+        price: "$159.99",
+        description: "لوحة مفاتيح RGB مع إضاءة قابلة للتخصيص. مثالية للاعبين وعشاق الإضاءة.",
+        specs: {
+            "نوع المفاتيح": "ميكانيكية",
+            "الإضاءة": "RGB 16.8 مليون لون",
+            "التوصيل": "سلكي + لاسلكي",
+            "المقاومة": "مقاومة للماء"
+        },
+        images: {
+            main: "products.keyboard.gamerpro_rgb",
+            side: null,
+            close: null
+        }
+    }
+};
+
+// Update breadcrumb navigation based on product
+function updateBreadcrumb(productId, productName) {
+    const breadcrumbCategory = document.getElementById('breadcrumb-category');
+    const breadcrumbProduct = document.getElementById('breadcrumb-product');
+    
+    // Determine category and URL based on product ID
+    let categoryName, categoryUrl, productDisplayName;
+    
+    if (productId.includes('mouse') && !productId.includes('mousepad')) {
+        categoryName = 'الفأرة';
+        categoryUrl = 'product_list.html?category=mouse';
+    } else if (productId.includes('keyboard')) {
+        categoryName = 'لوحات المفاتيح';
+        categoryUrl = 'product_list.html?category=keyboard';
+    } else if (productId.includes('headphones') || productId.includes('soundwave')) {
+        categoryName = 'السماعات';
+        categoryUrl = 'product_list.html?category=headphones';
+    } else if (productId.includes('mousepad')) {
+        categoryName = 'سجادات الفأرة';
+        categoryUrl = 'product_list.html?category=mousepad';
+    } else {
+        // Default fallback
+        categoryName = 'المنتجات';
+        categoryUrl = 'product_list.html';
+    }
+    
+    // Set breadcrumb category link
+    breadcrumbCategory.textContent = categoryName;
+    breadcrumbCategory.href = categoryUrl;
+    
+    // Set product name (shortened version)
+    if (productName.includes('سماعات')) {
+        productDisplayName = productName.replace('سماعات ', '');
+    } else if (productName.includes('فأرة')) {
+        productDisplayName = productName.replace('فأرة ', '');
+    } else if (productName.includes('لوحة مفاتيح')) {
+        productDisplayName = productName.replace('لوحة مفاتيح ', '');
+    } else if (productName.includes('سجادة')) {
+        productDisplayName = productName.replace('سجادة فأرة ', '');
+    } else {
+        productDisplayName = productName;
+    }
+    
+    breadcrumbProduct.textContent = productDisplayName;
+}
+
+// Update navigation active state based on product
+function updateNavigationActive(productId) {
+    // Reset all navigation items to inactive state
+    const navItems = [
+        'nav-mouse', 'nav-keyboard', 'nav-headphones', 'nav-mousepad',
+        'nav-mouse-mobile', 'nav-keyboard-mobile', 'nav-headphones-mobile', 'nav-mousepad-mobile'
+    ];
+    
+    navItems.forEach(id => {
+        const element = document.getElementById(id);
+        if (element) {
+            element.className = element.className.replace('text-primary font-semibold', 'text-gray-400 hover:text-primary transition-colors');
+            if (id.includes('mobile')) {
+                element.className = element.className.replace('px-4 py-2', 'px-4 py-2');
+            }
+        }
+    });
+    
+    // Set active state based on product category
+    let activeNavId, activeMobileNavId;
+    
+    if (productId.includes('mouse') && !productId.includes('mousepad')) {
+        activeNavId = 'nav-mouse';
+        activeMobileNavId = 'nav-mouse-mobile';
+    } else if (productId.includes('keyboard')) {
+        activeNavId = 'nav-keyboard';
+        activeMobileNavId = 'nav-keyboard-mobile';
+    } else if (productId.includes('headphones') || productId.includes('soundwave')) {
+        activeNavId = 'nav-headphones';
+        activeMobileNavId = 'nav-headphones-mobile';
+    } else if (productId.includes('mousepad')) {
+        activeNavId = 'nav-mousepad';
+        activeMobileNavId = 'nav-mousepad-mobile';
+    }
+    
+    // Apply active state
+    if (activeNavId) {
+        const desktopNav = document.getElementById(activeNavId);
+        const mobileNav = document.getElementById(activeMobileNavId);
+        
+        if (desktopNav) {
+            desktopNav.className = desktopNav.className.replace('text-gray-400 hover:text-primary transition-colors', 'text-primary font-semibold');
+        }
+        
+        if (mobileNav) {
+            mobileNav.className = mobileNav.className.replace('text-gray-400 hover:text-primary transition-colors', 'text-primary font-semibold');
+        }
+    }
+}
+
+// Load product data based on URL parameter
+function loadProduct() {
+    const urlParams = new URLSearchParams(window.location.search);
+    const productId = urlParams.get('product');
+    
+    if (productId && products[productId]) {
+        const product = products[productId];
+        
+        // Update product information
+        document.querySelector('h1').textContent = product.name;
+        document.querySelector('.text-3xl.font-bold.text-primary').textContent = product.price;
+        document.querySelector('.text-gray-300.mb-6').textContent = product.description;
+        
+        // Update specifications
+        const specsContainer = document.querySelector('.space-y-4.text-sm');
+        specsContainer.innerHTML = '';
+        
+        Object.entries(product.specs).forEach(([key, value]) => {
+            const specDiv = document.createElement('div');
+            specDiv.className = 'flex justify-between border-b border-gray-800 py-3';
+            specDiv.innerHTML = `
+                <p class="text-gray-400">${key}</p>
+                <p class="font-medium text-gray-200">${value}</p>
+            `;
+            specsContainer.appendChild(specDiv);
+        });
+        
+        // Update images
+        const images = document.querySelectorAll('[data-image]');
+        const imageKeys = Object.values(product.images);
+        
+        images.forEach((img, index) => {
+            if (imageKeys[index]) {
+                img.setAttribute('data-image', imageKeys[index]);
+                img.style.display = 'block';
+                img.parentElement.style.display = 'block';
+                img.parentElement.classList.remove('image-container-hidden');
+                
+                // Add error handler for this image
+                img.addEventListener('error', function() {
+                    handleImageError(this);
+                });
+            } else {
+                // Hide image container if no image available
+                img.style.display = 'none';
+                img.parentElement.style.display = 'none';
+                img.parentElement.classList.add('image-container-hidden');
+            }
+        });
+        
+        // Update breadcrumb navigation
+        updateBreadcrumb(productId, product.name);
+        
+        // Update navigation active state
+        updateNavigationActive(productId);
+        
+        // Adjust grid layout based on available images
+        const imageContainer = document.querySelector('.grid.grid-cols-2.gap-4');
+        const availableImages = imageKeys.filter(key => key).length;
+        
+        if (availableImages === 1) {
+            // Single image - make it full width
+            imageContainer.className = 'grid grid-cols-1 gap-4';
+            const mainImage = imageContainer.querySelector('.col-span-2');
+            if (mainImage) {
+                mainImage.className = 'rounded-xl overflow-hidden bg-card-dark';
+            }
+        } else if (availableImages === 2) {
+            // Two images - adjust layout
+            imageContainer.className = 'grid grid-cols-2 gap-4';
+            const mainImage = imageContainer.querySelector('.col-span-2');
+            if (mainImage) {
+                mainImage.className = 'col-span-2 rounded-xl overflow-hidden bg-card-dark';
+            }
+        } else {
+            // Three or more images - default layout
+            imageContainer.className = 'grid grid-cols-2 gap-4';
+        }
+    }
+}
+
+// Handle image loading errors
+function handleImageError(img) {
+    img.style.display = 'none';
+    img.parentElement.style.display = 'none';
+    img.parentElement.classList.add('image-container-hidden');
+}
+
+// Add error handlers to all images
+document.addEventListener('DOMContentLoaded', function() {
+    loadProduct();
+    initSearch();
+    
+    // Add error handlers to existing images
+    const images = document.querySelectorAll('img[data-image]');
+    images.forEach(img => {
+        img.addEventListener('error', function() {
+            handleImageError(this);
+        });
+    });
+});
+
+// Search functionality
+function initSearch() {
+    const searchInputs = document.querySelectorAll('#search-input-desktop, #search-input-mobile');
+    
+    searchInputs.forEach(input => {
+        input.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                e.preventDefault();
+                const searchTerm = this.value.toLowerCase().trim();
+                if (searchTerm) {
+                    // Redirect to product list page with search
+                    window.location.href = `product_list.html?search=${encodeURIComponent(searchTerm)}`;
+                }
+            }
+        });
+    });
+}
+
+// Mobile Menu Toggle
+function toggleMobileMenu() {
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenu.classList.toggle('hidden');
+}
+
+// Close mobile menu when clicking outside
+document.addEventListener('click', function(event) {
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuButton = event.target.closest('[onclick="toggleMobileMenu()"]');
+    
+    if (!mobileMenu.contains(event.target) && !menuButton) {
+        mobileMenu.classList.add('hidden');
+    }
+});
+
+// Close mobile menu on window resize
+window.addEventListener('resize', function() {
+    if (window.innerWidth >= 768) {
+        document.getElementById('mobile-menu').classList.add('hidden');
+    }
+});
+
+// Login Modal Functions
+function toggleLoginModal() {
+    const modal = document.getElementById('login-modal');
+    modal.classList.toggle('hidden');
+}
+
+function closeLoginModal() {
+    const modal = document.getElementById('login-modal');
+    modal.classList.add('hidden');
+}
+
+function switchToSignup() {
+    document.getElementById('login-form').classList.add('hidden');
+    document.getElementById('signup-form').classList.remove('hidden');
+    document.getElementById('modal-title').textContent = 'إنشاء حساب جديد';
+    document.getElementById('switch-text').textContent = 'لديك حساب بالفعل؟';
+    document.getElementById('switch-button').textContent = 'تسجيل الدخول';
+    document.getElementById('switch-button').setAttribute('onclick', 'switchToLogin()');
+}
+
+function switchToLogin() {
+    document.getElementById('signup-form').classList.add('hidden');
+    document.getElementById('login-form').classList.remove('hidden');
+    document.getElementById('modal-title').textContent = 'تسجيل الدخول';
+    document.getElementById('switch-text').textContent = 'ليس لديك حساب؟';
+    document.getElementById('switch-button').textContent = 'إنشاء حساب جديد';
+    document.getElementById('switch-button').setAttribute('onclick', 'switchToSignup()');
+}
+
+// Close modal when clicking outside
+document.addEventListener('click', function(event) {
+    const modal = document.getElementById('login-modal');
+    const modalContent = document.querySelector('.modal-content');
+    
+    if (event.target === modal && !modalContent.contains(event.target)) {
+        closeLoginModal();
+    }
+});
+</script>
+
+<!-- Login/Signup Modal -->
+<div id="login-modal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden flex items-center justify-center p-4">
+    <div class="modal-content bg-surface-dark rounded-xl p-8 w-full max-w-md relative">
+        <!-- Close Button -->
+        <button onclick="closeLoginModal()" class="absolute top-4 left-4 text-gray-400 hover:text-white transition-colors">
+            <span class="material-symbols-outlined">close</span>
+        </button>
+        
+        <!-- Modal Title -->
+        <h2 id="modal-title" class="text-2xl font-bold text-white mb-6 text-center">تسجيل الدخول</h2>
+        
+        <!-- Login Form -->
+        <form id="login-form" class="space-y-4">
+            <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">البريد الإلكتروني</label>
+                <input type="email" class="w-full px-4 py-3 bg-background-dark border border-gray-700 rounded-lg text-white focus:ring-primary focus:border-primary" placeholder="أدخل بريدك الإلكتروني" required>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">كلمة المرور</label>
+                <input type="password" class="w-full px-4 py-3 bg-background-dark border border-gray-700 rounded-lg text-white focus:ring-primary focus:border-primary" placeholder="أدخل كلمة المرور" required>
+            </div>
+            <div class="flex items-center justify-between">
+                <label class="flex items-center">
+                    <input type="checkbox" class="h-4 w-4 text-primary bg-background-dark border-gray-700 rounded focus:ring-primary">
+                    <span class="mr-2 text-sm text-gray-300">تذكرني</span>
+                </label>
+                <a href="#" class="text-sm text-primary hover:text-primary/80">نسيت كلمة المرور؟</a>
+            </div>
+            <button type="submit" class="w-full py-3 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-colors">تسجيل الدخول</button>
+        </form>
+        
+        <!-- Signup Form -->
+        <form id="signup-form" class="space-y-4 hidden">
+            <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">الاسم الكامل</label>
+                <input type="text" class="w-full px-4 py-3 bg-background-dark border border-gray-700 rounded-lg text-white focus:ring-primary focus:border-primary" placeholder="أدخل اسمك الكامل" required>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">البريد الإلكتروني</label>
+                <input type="email" class="w-full px-4 py-3 bg-background-dark border border-gray-700 rounded-lg text-white focus:ring-primary focus:border-primary" placeholder="أدخل بريدك الإلكتروني" required>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">كلمة المرور</label>
+                <input type="password" class="w-full px-4 py-3 bg-background-dark border border-gray-700 rounded-lg text-white focus:ring-primary focus:border-primary" placeholder="أدخل كلمة المرور" required>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-300 mb-2">تأكيد كلمة المرور</label>
+                <input type="password" class="w-full px-4 py-3 bg-background-dark border border-gray-700 rounded-lg text-white focus:ring-primary focus:border-primary" placeholder="أعد إدخال كلمة المرور" required>
+            </div>
+            <div class="flex items-center">
+                <input type="checkbox" class="h-4 w-4 text-primary bg-background-dark border-gray-700 rounded focus:ring-primary" required>
+                <span class="mr-2 text-sm text-gray-300">أوافق على <a href="#" class="text-primary hover:text-primary/80">شروط الخدمة</a> و <a href="#" class="text-primary hover:text-primary/80">سياسة الخصوصية</a></span>
+            </div>
+            <button type="submit" class="w-full py-3 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-colors">إنشاء حساب</button>
+        </form>
+        
+        <!-- Switch Forms -->
+        <div class="mt-6 text-center">
+            <p class="text-gray-300">
+                <span id="switch-text">ليس لديك حساب؟</span>
+                <button id="switch-button" onclick="switchToSignup()" class="text-primary hover:text-primary/80 font-medium mr-1">إنشاء حساب جديد</button>
+            </p>
+        </div>
+    </div>
+</div>
+
+</body></html>
